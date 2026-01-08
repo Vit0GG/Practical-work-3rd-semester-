@@ -1,0 +1,9 @@
+states: 0,1
+start: 0
+final: 1
+alphabet: a,b
+transitions:
+0,a,1
+0,b,0
+1,a,1
+1,b,0

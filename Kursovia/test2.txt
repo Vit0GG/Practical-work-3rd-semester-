@@ -1,0 +1,7 @@
+states: s0,s1
+start: s0
+final: s1
+alphabet: a,b
+transitions:
+s0,a,s0
+s0,b,s1

@@ -1,0 +1,3 @@
+﻿  Kursovia.cpp
+C:\Users\user\source\repos\Kursovia\Kursovia.cpp(124,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Kursovia.vcxproj -> C:\Users\user\source\repos\Kursovia\x64\Debug\Kursovia.exe
